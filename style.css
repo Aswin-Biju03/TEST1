@@ -1,0 +1,9 @@
+.list_item {
+  color: white;
+   border-radius: 10px;
+}
+.list_item:hover {
+  color: rgb(0, 0, 0);
+  background-color: green;
+  border-radius: 10px;
+}

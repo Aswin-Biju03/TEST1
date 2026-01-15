@@ -1,77 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Daily Groceries</title>
-    <link rel="stylesheet" href="./style.css" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
-  </head>
-  <body>
-    <section id="Home">
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid mx-5">
-          <a class="navbar-brand text-success" href="#">Daily Groccery</a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Services</a>
-              </li> 
-             <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Contact</a>
-              </li> 
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Groceries</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+  <section id="Home">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid mx-5">
+        <a class="navbar-brand text-success" href="#">Daily Groccery</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mx-5 mb-2 mb-lg-0">
+            <li class="nav-item ">
+              <a class="nav-link active mx-3 text-success " aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link list_item mx-3" aria-current="page" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link list_item mx-3" aria-current="page" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link list_item mx-3" aria-current="page" href="#contact">Contact</a>
+            </li>
+        </div>
+      </div>
+    </nav>
+    <div class="main d-lg-flex container align-items-center p-4 justify-content-between">
+      <div class="col-lg-6 col-12">
+        <h3 class="text-center fs-1 py-3 text-success">FRESH GROCERIES</h3>
+        <p class="text-center fs-5 mt-3">
+          Delivering farm-fresh fruits, veggies, and daily essentials straight
+          to your doorstep. Shop smart, save time, and enjoy quality
+          ingredients every single day
+        </p>
+      </div>
+      <div class="col-lg-6 col-12">
+        <img class="img-fluid"
+          src="https://static.vecteezy.com/system/resources/previews/057/173/446/non_2x/full-shopping-cart-with-colorful-fresh-vegetables-and-fruits-ready-for-checkout-at-a-grocery-store-file-no-background-full-shopping-cart-free-png.png"
+          alt="" />
+      </div>
+    </div>
+  </section>
+  <section id="about" class="mt-5">
+    <div class="container">
+      <h2 class="text-center fs-10 mt-5  text-success">About</h2>
+      <p>Daily Groceries was created with one simple mission — to make fresh, healthy food accessible to every home. We
+        partner with trusted local farmers and suppliers to bring you the finest fruits, vegetables, dairy products, and
+        pantry staples every single day.
+        From early-morning harvests to doorstep delivery, we take pride in quality, hygiene, and convenience. With us,
+        you
+        shop smarter, eat fresher, and spend less time at crowded markets — because good food shouldn’t be a chore.
+        Freshness Delivered Daily. 💚</p>
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+              aria-expanded="true" aria-controls="collapseOne">
+              Why should I order groceries online?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Ordering groceries online saves time, energy, and travel costs. Instead of
+              walking through crowded markets or waiting in long queues, you simply pick
+              what you need, place your order, and let it come to your doorstep.
+            </div>
           </div>
         </div>
-      </nav>
-      <div class="main d-lg-flex container align-items-center p-4">
-        <div class="col-lg-6 col-12">
-          <h3 class="text-center fs-1 py-3 text-success">FRESH GROCERIES</h3>
-          <p class="text-center fs-5 mt-3">
-            Delivering farm-fresh fruits, veggies, and daily essentials straight
-            to your doorstep. Shop smart, save time, and enjoy quality
-            ingredients every single day
-          </p>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              What are the advantages of buying from Daily Groceries?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              <ul class="mb-0">
+                <li>Fresh and hand-picked products daily</li>
+                <li>Affordable prices directly from farmers</li>
+                <li>No hidden fees or minimum order pressure</li>
+                <li>Fast delivery right to your home</li>
+                <li>Easy returns and customer support</li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="col-lg-6 col-12">
-          <img
-            class="img-fluid"
-            src="https://static.vecteezy.com/system/resources/previews/057/173/446/non_2x/full-shopping-cart-with-colorful-fresh-vegetables-and-fruits-ready-for-checkout-at-a-grocery-store-file-no-background-full-shopping-cart-free-png.png"
-            alt=""
-          />
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              Is everything fresh and hygienic?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Yes! All fruits, vegetables, and groceries are sourced directly from trusted suppliers and farms.
+              Each item is cleaned, packed, and handled with care — ensuring safety, hygiene, and freshness every time.
+            </div>
+          </div>
         </div>
       </div>
-    </section>
-    <section id="about">
-      <div class="container">
-        <h2 class="text-center fs-10 my-5 text-success">About</h2>
+    </div>
+  </section>
+  <section id="services" class="mt-5">
+    <div class="container">
+      <h2 class="text-center fs-10 mt-5 text-success">Services</h2>
+      <div class="d-flex flex-wrap justify-content-center align-items-center gap-4">
+        <div class="card mx-5" style="width: 18rem;">
+          <img src="https://i.etsystatic.com/38133925/r/il/cbee9b/6142145068/il_fullxfull.6142145068_44t3.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Get farm-fresh fruits and vegetables handpicked every morning.
+              Loaded with nutrition, delivered with care — straight from fields to your kitchen.</p>
+            <button class="btn btn-success" type="submit">Buy Now</button>
+          </div>
+        </div>
+        <div class="card mx-5" style="width: 18rem;">
+          <img src="https://i.etsystatic.com/38133925/r/il/cbee9b/6142145068/il_fullxfull.6142145068_44t3.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Skip the grocery queues!
+              Order online and enjoy fast, safe, and reliable delivery right to your doorstep.</p>
+            <button class="btn btn-success" type="submit">Buy Now</button>
+          </div>
+        </div>
+        <div class="card mx-5" style="width: 18rem;">
+          <img src="https://i.etsystatic.com/38133925/r/il/cbee9b/6142145068/il_fullxfull.6142145068_44t3.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">Affordable groceries every day.
+              Enjoy seasonal discounts, bundle offers, and budget-friendly essentials for your entire family.</p>
+            <button class="btn btn-success" type="submit">Buy Now</button>
+          </div>
+        </div>
       </div>
-    </section>
-  </body>
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"
-  ></script>
+    </div>
+  </section>
+  <section id="contact" class="mt-5">
+    <h3 class="text-success text-center">Follow us on our pages</h3>
+    <div class="d-flex justify-content-center gap-5 mt-3 fs-1">
+      <a href="#" class="text-success" target="_blank"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-success" target="_blank"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-success" target="_blank"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="text-success" target="_blank"><i class="bi bi-youtube"></i></a>
+      <a href="#" class="text-success" target="_blank"><i class="bi bi-whatsapp"></i></a>
+    </div>
+  </section>
+  <footer class="row bg-success text-white p-4 mt-5">
+    <div class="col-lg-6 text-center">
+      <h3 class="text-white">FRESH GROCERIES</h3>
+      <p class="mb-0">Freshness delivered daily</p>
+    </div>
+    <div class="col-lg-6">
+      <h5 class="fw-bold">Contact Us</h5>
+      <h5 class="text-white">Kochi, Kerala</h5>
+      <p class="mb-0">support@dailygrocery.com</p>
+    </div>
+  </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
 </html>
